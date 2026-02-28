@@ -4,8 +4,6 @@ This page documents the **UML class diagram** for the OceanView Resort Reservati
 
 ## Diagram overview
 
-![Class Diagram](src/main/webapp/assets/Class Diagram.jpg)
-
 ![Class Diagram](https://github.com/user-attachments/assets/c5f08f67-1887-40e8-817a-e1ce83355436)
 
 
