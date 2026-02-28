@@ -1,0 +1,22 @@
+# OceanView Resort Reservation System – Wiki Home
+## Welcome to the OceanView Resort Reservation System wiki.
+This wiki provides deeper documentation than the main README.md and is intended for developers, QA engineers, and administrators working on or operating the system.
+
+### Key pages
+Architecture Overview – Docs/Wiki_Architecture.md
+High-level system design, layers, and main components.
+
+Setup & Deployment – Docs/Wiki_Setup_and_Deployment.md
+Environment requirements, configuration, and deployment steps.
+
+Functional Features – Docs/Wiki_Features.md
+End‑user and admin capabilities, broken down by module.
+
+Testing & Quality – Docs/Wiki_Testing_and_Quality.md
+Testing strategy, coverage, and how to run/extend tests.
+
+Security & Best Practices – Docs/Wiki_Security_and_Best_Practices.md
+XSS protection, validation, and operational recommendations.
+
+Versioning & Releases – Docs/Wiki_Versioning_and_Releases.md
+Semantic versioning model and release workflow.
