@@ -17,7 +17,7 @@ Guidelines:
 - `v1.0.0` – Initial stable release of core reservation, room, guest, billing, and discount features.
 - `v2.0.0` – Major update introducing Strategy/Observer patterns, dashboards, and UI theme updates.
 - `v3.0.0` – Major update with dashboard KPIs, validation and error handling hardening.
-- `v3.0.1` – Patch release adding README, MIT license, and documentation improvements.
+- `v3.0.4` – Patch release adding README, MIT license, and documentation improvements.
 
 See `Docs/RELEASE_NOTES.md` for more detailed notes on each release.
 
