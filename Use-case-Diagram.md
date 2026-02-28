@@ -4,9 +4,8 @@ This page documents the **UML use case diagram** for the OceanView Resort Reserv
 
 ## Diagram overview
 
-![Use Case Diagram](src/main/webapp/assets/UseCase.drawio.png)
+<img width="2745" height="2083" alt="UseCase drawio" src="https://github.com/user-attachments/assets/dbd50ca2-bb4c-4afb-a07e-4085b81bae85" />
 
-*Image source: src/main/webapp/assets/UseCase.drawio.png.
 
 ---
 
