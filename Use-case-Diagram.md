@@ -1,15 +1,177 @@
-<html>
-<body>
-<!--StartFragment--><h1 id="use-case-diagram" md-src-pos="0..18" style="box-sizing: border-box; position: relative; margin-top: 1em; margin-bottom: 16px; font-weight: bold; line-height: 1.4; font-size: 2.2em; padding-top: 0.6em; color: rgb(188, 190, 196); font-family: Helvetica, Arial, freesans, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(25, 26, 28); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Use Case Diagram</h1><p md-src-pos="20..227" style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px; color: rgb(188, 190, 196); font-family: Helvetica, Arial, freesans, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(25, 26, 28); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-src-pos="20..43" style="box-sizing: border-box;">This page documents the</span><span> </span><strong md-src-pos="44..68" style="font-weight: bold; box-sizing: border-box;">UML use case diagram</strong><span> </span><span md-src-pos="69..113" style="box-sizing: border-box;">for the OceanView Resort Reservation System.</span><span> </span><span md-src-pos="114..139" style="box-sizing: border-box;">The diagram shows actors,</span><span> </span><span md-src-pos="140..149" style="box-sizing: border-box;">use cases</span><span> </span>(<span md-src-pos="151..173" style="box-sizing: border-box;">system functionalities</span>)<span md-src-pos="174..175" style="box-sizing: border-box;">,</span><span> </span><span md-src-pos="176..227" style="box-sizing: border-box;">and their relationships within the system boundary.</span></p><h2 id="diagram-overview" md-src-pos="229..248" style="box-sizing: border-box; position: relative; margin-top: 1em; margin-bottom: 16px; font-weight: bold; line-height: 1.2; font-size: 1.8em; padding-top: 0.6em; color: rgb(188, 190, 196); font-family: Helvetica, Arial, freesans, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(25, 26, 28); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Diagram overview</h2><p md-src-pos="250..312" style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px; color: rgb(188, 190, 196); font-family: Helvetica, Arial, freesans, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(25, 26, 28); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><img src="http://localhost:63342/markdownPreview/214928500/src/main/webapp/assets/UseCase.drawio.png" alt="Use Case Diagram" __idea-generated="true" md-src-pos="250..312" style="border: 0px; box-sizing: border-box; max-width: 100%;"></p><p md-src-pos="314..371" style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px; color: rgb(188, 190, 196); font-family: Helvetica, Arial, freesans, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(25, 26, 28); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">*<span md-src-pos="315..327" style="box-sizing: border-box;">Image source</span>:<span> </span><span md-src-pos="329..371" style="box-sizing: border-box;">src/main/webapp/assets/UseCase.drawio.png.</span></p><hr style="box-sizing: border-box; height: 1px; padding: 0px; margin: 20px 0px; border: 0px none; background-color: rgb(50, 52, 56); color: rgb(188, 190, 196); font-family: Helvetica, Arial, freesans, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h2 id="use-case-notation-uml" md-src-pos="378..404" style="box-sizing: border-box; position: relative; margin-top: 1em; margin-bottom: 16px; font-weight: bold; line-height: 1.2; font-size: 1.8em; padding-top: 0.6em; color: rgb(188, 190, 196); font-family: Helvetica, Arial, freesans, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(25, 26, 28); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Use case notation (UML)</h2>
-Element | Meaning
--- | --
-Actor | User role or external system that interacts with the system (stick figure or system box).
-Use case (ellipse) | A goal or piece of functionality the system offers.
-System boundary | Rectangle enclosing all use cases; everything inside is “OceanView Resort”.
-«include» | Mandatory: the base use case always includes the included use case (arrow from included → base).
-«extend» | Optional: the extending use case may extend the base under certain conditions (arrow from extending → base).
-Association (line) | Links an actor to a use case the actor can perform.
+# Use Case Diagram
 
-<p md-src-pos="8419..8538" style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px; color: rgb(188, 190, 196); font-family: Helvetica, Arial, freesans, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(25, 26, 28); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span md-src-pos="8419..8463" style="box-sizing: border-box;">Not every use case may be fully implemented;</span><span> </span><span md-src-pos="8464..8472" style="box-sizing: border-box;">refer to</span><span> </span><code md-src-pos="8473..8491" style="box-sizing: border-box; font: 0.9em &quot;JetBrains Mono&quot;, Consolas, &quot;Liberation Mono&quot;, Menlo, Courier, monospace; padding: 0.2em 0.4em; margin: 2px; border-radius: 3px; color: rgb(188, 190, 196); background-color: rgba(212, 222, 231, 0.098);">Wiki_Features.md</code><span> </span><span md-src-pos="8492..8538" style="box-sizing: border-box;">and the application code for current coverage.</span></p><hr style="box-sizing: border-box; height: 1px; padding: 0px; margin: 20px 0px; border: 0px none; background-color: rgb(50, 52, 56); color: rgb(188, 190, 196); font-family: Helvetica, Arial, freesans, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><h2 id="see-also" md-src-pos="8545..8556" style="box-sizing: border-box; position: relative; margin-top: 1em; margin-bottom: 16px; font-weight: bold; line-height: 1.2; font-size: 1.8em; padding-top: 0.6em; color: rgb(188, 190, 196); font-family: Helvetica, Arial, freesans, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(25, 26, 28); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">See also</h2><ul md-src-pos="8558..8812" style="box-sizing: border-box; padding: 0px 0px 0px 2em; margin-top: 16px; margin-bottom: 16px; color: rgb(188, 190, 196); font-family: Helvetica, Arial, freesans, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(25, 26, 28); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li md-src-pos="8558..8640" style="box-sizing: border-box;"><strong md-src-pos="8560..8583" style="font-weight: bold; box-sizing: border-box;">Functional Features</strong><span> </span>–<span> </span><code md-src-pos="8586..8604" style="box-sizing: border-box; font: 0.9em &quot;JetBrains Mono&quot;, Consolas, &quot;Liberation Mono&quot;, Menlo, Courier, monospace; padding: 0.2em 0.4em; margin: 2px; border-radius: 3px; color: rgb(188, 190, 196); background-color: rgba(212, 222, 231, 0.098);">Wiki_Features.md</code><span> </span>– detailed feature list by module</li><li md-src-pos="8641..8731" style="box-sizing: border-box;"><strong md-src-pos="8643..8668" style="font-weight: bold; box-sizing: border-box;">Architecture Overview</strong><span> </span>–<span> </span><code md-src-pos="8671..8693" style="box-sizing: border-box; font: 0.9em &quot;JetBrains Mono&quot;, Consolas, &quot;Liberation Mono&quot;, Menlo, Courier, monospace; padding: 0.2em 0.4em; margin: 2px; border-radius: 3px; color: rgb(188, 190, 196); background-color: rgba(212, 222, 231, 0.098);">Wiki_Architecture.md</code><span> </span>– layers, controllers, and services</li><li md-src-pos="8732..8812" style="box-sizing: border-box;"><strong md-src-pos="8734..8751" style="font-weight: bold; box-sizing: border-box;">Class Diagram</strong><span> </span>–<span> </span><code md-src-pos="8754..8777" style="box-sizing: border-box; font: 0.9em &quot;JetBrains Mono&quot;, Consolas, &quot;Liberation Mono&quot;, Menlo, Courier, monospace; padding: 0.2em 0.4em; margin: 2px; border-radius: 3px; color: rgb(188, 190, 196); background-color: rgba(212, 222, 231, 0.098);">Wiki_Class_Diagram.md</code><span> </span>– domain model and relationships</li></ul><!--EndFragment-->
-</body>
-</html>
+This page documents the **UML use case diagram** for the OceanView Resort Reservation System. The diagram shows actors, use cases (system functionalities), and their relationships within the system boundary.
+
+## Diagram overview
+
+![Use Case Diagram](src/main/webapp/assets/UseCase.drawio.png)
+
+*Image source: src/main/webapp/assets/UseCase.drawio.png.
+
+---
+
+## Use case notation (UML)
+
+| Element | Meaning |
+|--------|--------|
+| **Actor** | User role or external system that interacts with the system (stick figure or system box). |
+| **Use case** (ellipse) | A goal or piece of functionality the system offers. |
+| **System boundary** | Rectangle enclosing all use cases; everything inside is “OceanView Resort”. |
+| **«include»** | Mandatory: the base use case always includes the included use case (arrow from included → base). |
+| **«extend»** | Optional: the extending use case may extend the base under certain conditions (arrow from extending → base). |
+| **Association** (line) | Links an actor to a use case the actor can perform. |
+
+---
+
+## System boundary
+
+All use cases are inside the boundary **OceanView Resort Use Case Diagram**, representing the scope of the reservation system.
+
+---
+
+## Actors
+
+### Human actors
+
+| Actor | Description | Primary use cases |
+|-------|-------------|--------------------|
+| **User** | General user of the system | Login, Request Password Reset, Register Guest, Update Guest Information, View Guest Status/Details, Search Guests, Create Reservation, View Reservation |
+| **Reservationist** | Staff focused on guests and reservations | Login, Register Guest, View/Search Guests, Create/Manage/View/Filter/Cancel Reservation, Generate Bill, Process Payment, Check In/Out Guest, Discount CRUD, Toggle Discount Status, Generate Report, View User Details |
+| **Administrator** | High-privilege staff with full management | All Maintainer capabilities plus View User Details, Generate Report; full Room, Room Type, User, and Discount management |
+| **Manager** | Oversight role | View Reservation, View User Details, Generate Report |
+| **Maintainer** | System and data maintenance | View/Create/Update/Delete User; View/Create/Update/Delete Room; Create/Update/Delete Room Type; Create/Update/Delete Discount, Toggle Discount Status |
+
+### External system actors
+
+| Actor | Description | Primary use cases |
+|-------|-------------|--------------------|
+| **Payment Gateway** | Payment processing (one instance for refunds) | Request Payment Refund |
+| **Payment Gateway** | Payment processing (another instance for payments) | Process Payment |
+| **googleOAuth** | External authentication | Login with Google OAuth |
+| **External Email System** | Sending notifications | Send Password Reset Email, Send Reservation Confirmation Email, Send Reservation Cancellation Email, Send Bill |
+
+### Diagram note
+
+**Reservation** is shown as an actor linked to **Create Reservation**; it represents the role that initiates reservation creation (in practice, User or Reservationist).
+
+---
+
+## Use cases by area
+
+### 1. Authentication and account
+
+| Use case | Actors | Include / extend |
+|----------|--------|-------------------|
+| **Login** | User, Reservationist | «include» Valid Credentials; «extend» Login with Google OAuth (googleOAuth) |
+| **Login with Google OAuth** | googleOAuth | Extends Login |
+| **Request Password Reset** | User | Extends Reset Password with OTP |
+| **Reset Password with OTP** | — | Extends Send Password Reset Email (External Email System) |
+| **Send Password Reset Email** | External Email System | — |
+
+### 2. User and guest management
+
+| Use case | Actors |
+|----------|--------|
+| **View User** | Maintainer, Administrator |
+| **View User Details** | Manager, Administrator, Reservationist |
+| **Create User** | Maintainer, Administrator |
+| **Update User** | Maintainer, Administrator |
+| **Delete User** | Maintainer, Administrator |
+| **Register Guest** | User, Reservationist | «include» Create Guest Information |
+| **Update Guest Information** | User |
+| **View Guest Details** | User, Reservationist |
+| **View Guest Status** | User, Reservationist |
+| **Search Guests** | User, Reservationist |
+
+### 3. Reservation management
+
+| Use case | Actors | Include / extend |
+|----------|--------|-------------------|
+| **Create Reservation** | User, Reservation, Reservationist | «include» Check Room Availability; «extend» Send Reservation Confirmation Email (External Email System) |
+| **Manage Reservation** | Reservationist | «include» View Reservation |
+| **View Reservation** | User, Manager, Reservationist |
+| **Filter Reservations** | Reservationist |
+| **Cancel Reservation** | Reservationist | «extend» Send Reservation Cancellation Email (External Email System) |
+| **Check In Guest** | Reservationist |
+| **Check Out Guest** | Reservationist |
+
+### 4. Room and room type management
+
+| Use case | Actors |
+|----------|--------|
+| **View Room** | Maintainer, Administrator |
+| **Create Room** | Maintainer, Administrator |
+| **Update Room** | Maintainer, Administrator |
+| **Delete Room** | Maintainer, Administrator |
+| **Create Room Type** | Maintainer, Administrator |
+| **Update Room Type** | Maintainer, Administrator |
+| **Delete Room Type** | Maintainer, Administrator |
+
+### 5. Billing and payment
+
+| Use case | Actors | Include / extend |
+|----------|--------|-------------------|
+| **Generate Bill** | Reservationist | «include» Calculate Tax; «include» Apply Amount Discount; «include» Apply Promotion |
+| **Process Payment** | Reservationist | «extend» Send Bill (External Email System, Payment Gateway) |
+| **Send Bill** | External Email System, Payment Gateway | Extends Process Payment |
+| **Request Payment Refund** | Payment Gateway |
+
+### 6. Discount management
+
+| Use case | Actors |
+|----------|--------|
+| **Create Discount** | Maintainer, Administrator, Reservationist |
+| **Update Discount** | Maintainer, Administrator, Reservationist |
+| **Delete Discount** | Maintainer, Administrator, Reservationist |
+| **Toggle Discount Status** | Maintainer, Administrator, Reservationist |
+
+### 7. Reporting
+
+| Use case | Actors | Include / extend |
+|----------|--------|-------------------|
+| **Generate Report** | Manager, Administrator, Reservationist | «include» Export Report (PDF/Excel) |
+
+---
+
+## Include and extend summary
+
+| Base use case | «include» (always runs) | «extend» (optional) |
+|---------------|--------------------------|----------------------|
+| Login | Valid Credentials | Login with Google OAuth |
+| Register Guest | Create Guest Information | — |
+| Create Reservation | Check Room Availability | Send Reservation Confirmation Email |
+| Manage Reservation | View Reservation | — |
+| Cancel Reservation | — | Send Reservation Cancellation Email |
+| Generate Bill | Calculate Tax, Apply Amount Discount, Apply Promotion | — |
+| Process Payment | — | Send Bill |
+| Generate Report | Export Report (PDF/Excel) | — |
+
+---
+
+## Mapping to implementation
+
+The following maps diagram use cases to the current codebase (servlets, services, and features described in the Architecture and Features wikis):
+
+| Diagram area | Implementation |
+|--------------|----------------|
+| **Login / auth** | `UserController`, login flow; Google OAuth and password reset may be partial or planned. |
+| **User CRUD** | `UserController`, `UserService`, `UserDAO`. |
+| **Guest management** | `GuestController`, `GuestService`, `GuestDAO`; Register Guest = create guest; Update/View/Search = guest operations. |
+| **Reservation** | `ReservationController`, `ReservationService`, `ReservationDAO`; create, view, update, cancel; room availability checks. |
+| **Check In / Check Out** | Implemented via reservation status (e.g. `ReservationStatus`) and possibly dashboard actions. |
+| **Room & Room Type** | `RoomController`, `RoomTypeController`, and corresponding services/DAOs. |
+| **Generate Bill** | `BillController`, `BillService`; tax, discount (Strategy), and promotion logic. |
+| **Process Payment** | Billing/payment flow; integration with external payment gateway as configured. |
+| **Discount CRUD / Toggle** | `DiscountController`, `DiscountService`, `DiscountDAO`. |
+| **Generate Report** | Reporting endpoints; export to PDF (OpenPDF) and Excel (Apache POI). |
+| **Emails** | `com.oceanview.resort.messaging` (e.g. Kafka + JavaMail) for confirmation, cancellation, password reset, and send bill. |
+
+Not every use case may be fully implemented; refer to `Wiki_Features.md` and the application code for current coverage.
+
+---
+
+## See also
+
+- **Functional Features** – `Wiki_Features.md` – detailed feature list by module  
+- **Architecture Overview** – `Wiki_Architecture.md` – layers, controllers, and services  
+- **Class Diagram** – `Wiki_Class_Diagram.md` – domain model and relationships  
