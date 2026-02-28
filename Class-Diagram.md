@@ -144,6 +144,6 @@ For exact fields and methods, see the Java classes in `src/main/java/com/oceanvi
 
 ## See also
 
-- **Architecture Overview** – `Wiki_Architecture.md` – layers, request flow, and data model overview  
-- **Functional Features** – `Wiki_Features.md` – what each module does  
-- **Security & Best Practices** – `Wiki_Security_and_Best_Practices.md` – validation and safety around these entities  
+- **Architecture Overview** – `Wiki_Architecture` – layers, request flow, and data model overview  
+- **Functional Features** – `Wiki_Features` – what each module does  
+- **Security & Best Practices** – `Wiki_Security_and_Best_Practices` – validation and safety around these entities  
