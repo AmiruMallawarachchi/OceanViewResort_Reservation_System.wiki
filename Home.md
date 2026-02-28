@@ -29,5 +29,3 @@ This wiki provides deeper documentation than the main `README.md` and is intende
 - **Versioning & Releases** – `Docs/Wiki_Versioning_and_Releases.md`  
   Semantic versioning model and release workflow.
 
-You can copy each of these markdown files into corresponding **GitHub Wiki** pages (`Home`, `Architecture`, `Setup & Deployment`, etc.) to publish them on GitHub.
-
