@@ -172,6 +172,6 @@ Not every use case may be fully implemented; refer to `Wiki_Features.md` and the
 
 ## See also
 
-- **Functional Features** – `Wiki_Features.md` – detailed feature list by module  
-- **Architecture Overview** – `Wiki_Architecture.md` – layers, controllers, and services  
-- **Class Diagram** – `Wiki_Class_Diagram.md` – domain model and relationships  
+- **Functional Features** – `Wiki_Features` – detailed feature list by module  
+- **Architecture Overview** – `Wiki_Architecture` – layers, controllers, and services  
+- **Class Diagram** – `Wiki_Class_Diagram` – domain model and relationships  
